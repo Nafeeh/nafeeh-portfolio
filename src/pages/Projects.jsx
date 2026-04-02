@@ -19,7 +19,7 @@ const projects = [
     desc: 'Official event invitation and dynamic registration system for the Noor Iftar Series.',
     tech: ['HTML5', 'CSS3', 'JavaScript'],
     gradient: 'from-accent-purple/20 to-pink-500/20',
-    image: '/assets/project_fintech.png',
+    image: '/assets/noor_iftar_preview.png',
     link: 'https://noor-iftar.vercel.app/'
   }
 ];

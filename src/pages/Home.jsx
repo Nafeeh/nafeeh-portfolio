@@ -124,7 +124,7 @@ export default function Home() {
             className="group relative rounded-3xl overflow-hidden bg-secondary glass border border-white/5 md:translate-y-12 block"
           >
             <div className="aspect-video relative overflow-hidden">
-               <img src="/assets/project_fintech.png" alt="Noor Iftar Series" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+               <img src="/assets/noor_iftar_preview.png" alt="Noor Iftar Series" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                <div className="absolute inset-0 bg-gradient-to-br from-accent-purple/20 to-pink-500/20 pointer-events-none mix-blend-overlay" />
             </div>
             <div className="p-8">
